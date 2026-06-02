@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "name": "PrimaryA",
+    "maps": [
+        {
+            "name": "MagazineEject",
+            "id": "c3e88367-e087-4392-b52f-0b0fd838ae09",
+            "actions": [
+                {
+                    "name": "Eject",
+                    "type": "Button",
+                    "id": "7cf17248-76ae-4c71-99e9-b6fe2f441d14",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "547df4c0-50ad-4ff3-b875-369a0371bc5b",
+                    "path": "<XRController>{RightHand}/{PrimaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Eject",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "521c8a1b-7d92-44d1-bb61-b40528caeb7c",
+                    "path": "<XRController>{LeftHand}/{PrimaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Eject",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
